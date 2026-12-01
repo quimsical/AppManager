@@ -89,7 +89,7 @@
     <string name="license">License</string>
     <string name="license_message" translatable="false"><a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General
         Public License v3.0</a></string>
-    <string name="copyright_message" translatable="false">© 2020–2025 <a href="https://github.com/MuntashirAkon">Muntashir Al-Islam</a></string>
+    <string name="copyright_message" translatable="false">© 2020–2026 <a href="https://github.com/MuntashirAkon">Muntashir Al-Islam</a></string>
     <string name="third_party">Third-party libraries and icons</string>
     <string name="third_party_message" translatable="false">-
         <a href="https://github.com/zhanghai/AndroidFastScroll">AndroidFastScroll</a> (Apache 2.0)
@@ -527,6 +527,15 @@
     <string name="failed_to_fetch_package_info">Could not fetch package info</string>
     <string name="batch_ops">Batch operations</string>
     <string name="operation_running">Operation running…</string>
+    <string name="action_running">Running %1$s…</string>
+    <string name="progress_operation_with_text">%1$s · %2$s</string>
+    <string name="progress_percent_complete">%1$d%% complete</string>
+    <string name="action_running_on_package">Running on %1$s…</string>
+    <string name="action_running_for_package">Running %1$s for %2$s…</string>
+    <string name="action_install_existing">Install existing app</string>
+    <string name="action_device_state">Device state</string>
+    <string name="action_run_script">Run script</string>
+    <string name="action_send_broadcast">Send broadcast</string>
     <string name="full_stop_tap_to_see_details">. Tap to see details.</string>
     <string name="try_again">Try again</string>
     <string name="install_app_message">Do you want to install this app?</string>
@@ -1140,9 +1149,12 @@
     <string name="vt_uploading">VirusTotal: Uploading…</string>
     <string name="vt_queued">VirusTotal: Queued</string>
     <string name="vt_failed">VirusTotal: Failed</string>
+    <string name="vt_pending_consent">VirusTotal: Waiting for upload consent</string>
+    <string name="vt_cancelled">VirusTotal: Cancelled</string>
     <string name="vt_success">VirusTotal: %1$d/%2$d</string>
     <string name="vt_scan_date">Scan date: %1$s</string>
     <string name="vt_permalink">Permanent link to VirusTotal</string>
+    <string name="vt_engine_results">Antivirus engine results</string>
     <string name="vt_slowness_warning">Depending on the Internet speed and load on the server, this may take a while.</string>
     <string name="vt_disclaimer">VirusTotal and its logos are a trademark of Chronicle LLC. Neither App Manager—the API client—nor its authors are responsible for any data you may send to VirusTotal.</string>
     <string name="pref_vt_apikey">VirusTotal API Key</string>
@@ -1402,8 +1414,7 @@
         <item quantity="other">%d files</item>
     </plurals>
     <string name="go_to_path">Go to…</string>
-    <string name="pdf_zoom_in">Zoom in</string>
-    <string name="pdf_zoom_out">Zoom out</string>
+    <string name="pdf_fit_width">Fit to width</string>
     <string name="pdf_go_to_page">Go to page…</string>
     <string name="pdf_print">Print</string>
     <string name="pdf_export_format">Export format</string>
@@ -1419,6 +1430,34 @@
     <string name="title_audio_player">Audio player</string>
     <string name="title_pdf_viewer">PDF viewer</string>
     <string name="pdf_viewer_error">Unable to open this PDF.</string>
+    <string name="title_image_viewer">Image viewer</string>
+    <string name="image_viewer_error">Unable to open this image.</string>
+    <string name="title_font_viewer">Font viewer</string>
+    <string name="font_viewer_error">Unable to open this font.</string>
+    <string name="font_viewer_preview_text">Preview text</string>
+    <string name="font_viewer_face">Font %1$d</string>
+    <string name="font_viewer_style_regular">Regular</string>
+    <string name="font_viewer_style_bold">Bold</string>
+    <string name="font_viewer_style_italic">Italic</string>
+    <string name="font_viewer_style_bold_italic">Bold italic</string>
+    <string name="font_viewer_weight">Weight %1$d</string>
+    <string name="font_viewer_ttc_index">TTC index %1$d</string>
+    <string name="font_viewer_variations">Variations %1$s</string>
+    <string name="font_viewer_text_size_decrease">Decrease text size</string>
+    <string name="font_viewer_text_size_increase">Increase text size</string>
+    <string name="font_viewer_text_size_reset">Reset text size</string>
+    <string name="font_viewer_sample_text">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz
+0123456789
+\nThe quick brown fox jumps over the lazy dog.
+\n! ? @ # $ % &amp; * ( ) [ ] { } / \\ &lt; &gt; + - =</string>
+    <string name="image_reset_zoom">Fit to screen</string>
+    <string name="image_rotate_left">Rotate left</string>
+    <string name="image_rotate_right">Rotate right</string>
+    <string name="image_edit_unavailable">No image editor is available.</string>
+    <string name="image_set_wallpaper">Set as wallpaper</string>
+    <string name="image_wallpaper_failed">Unable to set wallpaper.</string>
+    <string name="image_metadata">Metadata</string>
+    <string name="image_metadata_name">Name</string>
     <string name="audio_action_play">Play</string>
     <string name="audio_action_pause">Pause</string>
     <string name="audio_action_previous">Previous</string>
@@ -1491,6 +1530,14 @@
     <string name="date">Date</string>
     <string name="pref_use_vt">Use VirusTotal</string>
     <string name="virus_total">VirusTotal</string>
+    <string name="vt_view_report">View report</string>
+    <string name="vt_rescan">Rescan</string>
+    <string name="vt_retry">Retry</string>
+    <string name="vt_cancel_scan">Cancel scan</string>
+    <string name="vt_update_report">Update report</string>
+    <string name="vt_report_unavailable">Report unavailable</string>
+    <string name="mark_as_read">Mark as read</string>
+    <string name="mark_as_unread">Mark as unread</string>
     <string name="pref_use_vt_no_internet">VirusTotal requires the Internet to operate which isn\'t enabled. Please enable <a href="app-manager://settings/privacy_prefs/toggle_internet">“Use the Internet”</a> first.</string>
     <string name="pref_use_log_viewer">Use log viewer</string>
     <string name="pref_installer">Use the installer</string>
